@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Midyat Cepte</string>
+    <style name="Theme.Midyat" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/teal</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <color name="teal">#0F766E</color>
+    <color name="amber">#D97706</color>
+</resources>
